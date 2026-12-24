@@ -1,6 +1,9 @@
-# Sandeep N S — Developer Portfolio
+# Anas Y — Portfolio
 
-A responsive, single-page portfolio for .NET and full-stack development work. It is built with React, Vite, Tailwind CSS v4, and a small custom stylesheet for the editorial artwork and motion effects.
+A responsive, single-page portfolio for my application and production support work: ITIL, SQL, Windows Server, monitoring and automation. It is built with React, Vite, Tailwind CSS v4 and a small custom stylesheet for artwork and motion effects.
+
+- GitHub: https://github.com/Anasklbm
+- LinkedIn: https://linkedin.com/in/anas-y-65155821a/
 
 ## Requirements
 
@@ -40,8 +43,13 @@ Add a custom domain through Netlify's domain settings after choosing one. Once t
 
 ## Project structure
 
-- `src/App.jsx` — portfolio content, navigation, projects, and scroll-reveal behavior
-- `src/index.css` — Tailwind import, theme tokens, and base styles
-- `src/App.css` — portrait/project placeholders and reduced-motion-aware animations
+- `index.html` — page title and search and sharing metadata
+- `src/App.jsx` — portfolio content, navigation, projects, CV downloads and contact details
+- `src/index.css` — Tailwind import, theme tokens and base styles
+- `src/App.css` — hero, card and project styles, with reduced-motion-aware animations
 - `public/CV/` — downloadable CV files
+  - `ANAS_Y_Production_Support_Engineer.pdf`
+  - `ANAS_Y_Application_Support_Engineer.pdf`
+  - `Anas_Y_IT_Support_Engineer.pdf`
+- `public/image/` — hero image
 - `public/favicon.svg` — portfolio favicon
